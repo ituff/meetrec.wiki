@@ -30,7 +30,7 @@ mixes in system audio (the other participants) and your microphone, and saves a 
 - Portable, no installer, no admin rights, no driver needed.
 - UI available in Simplified Chinese and English.
 
-![Workflow](images/workflow.png)
+![Workflow](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/workflow.png)
 
 ## 2. Download and install
 
@@ -74,7 +74,7 @@ mixes in system audio (the other participants) and your microphone, and saves a 
 
 ## 3. The main window at a glance
 
-![Main window and all states](images/ui-overview.png)
+![Main window and all states](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/ui-overview.png)
 
 | Area | Purpose |
 |---|---|
@@ -118,7 +118,7 @@ As soon as a window is selected the level meters go live — **verify before you
    own audio device selection which may differ from the Windows default — match them in the two
    selectors, otherwise that source ends up **silent**.
 
-![Audio mixing](images/audio-mix.png)
+![Audio mixing](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/audio-mix.png)
 
 ### Step 3: Quality and save location
 

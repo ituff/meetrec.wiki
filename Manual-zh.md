@@ -27,7 +27,7 @@ Zoom、腾讯会议或正在演示的 PPT),可选混入系统声音(对方/参�
 - 免安装、免管理员、无需驱动,解压即用
 - 界面支持简体中文与英文
 
-![工作流程](images/workflow.png)
+![工作流程](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/workflow.png)
 
 ## 2. 下载与安装
 
@@ -71,7 +71,7 @@ Zoom、腾讯会议或正在演示的 PPT),可选混入系统声音(对方/参�
 
 ## 3. 认识主界面
 
-![主界面与全部状态](images/ui-overview.png)
+![主界面与全部状态](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/ui-overview.png)
 
 | 区域 | 说明 |
 |---|---|
@@ -113,7 +113,7 @@ Zoom、腾讯会议或正在演示的 PPT),可选混入系统声音(对方/参�
    Windows 默认设备不同;请在 MeetRec 的两个设备选择器中选与会议软件一致的设备,
    否则对应声源会是**无声**的。
 
-![音频混音](images/audio-mix.png)
+![音频混音](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/audio-mix.png)
 
 ### 第 3 步:画质与保存位置
 
