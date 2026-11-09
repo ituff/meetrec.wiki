@@ -31,7 +31,7 @@ settings → error codes → troubleshooting → FAQ.)
 3. 选择会议窗口 → 确认电平条 → 开始录制 /
    Pick the meeting window → check the level meters → start recording.
 
-![界面总览 / UI overview](images/ui-overview.png)
+![界面总览 / UI overview](https://raw.githubusercontent.com/wiki/ituff/meetrec/images/ui-overview.png)
 
 ## 相关链接 / Links
 
